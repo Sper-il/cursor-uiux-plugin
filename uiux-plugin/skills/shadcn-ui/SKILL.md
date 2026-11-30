@@ -39,17 +39,22 @@ import { Badge } from '@/components/ui/badge';
 - Dark mode via `next-themes` or a `dark` class on `<html>`.
 - Keep CSS variables as the single source of truth for colors.
 
-## Custom registries (MagicUI, etc.)
+## Custom registries (MagicUI, Acme, etc.)
 Khai báo trong `components.json` của project (không phải `.cursor/`):
 ```json
 {
   "registries": {
-    "@magicui": "https://magicui.design/r/{name}.json"
+    "@magicui": "https://magicui.design/r/{name}.json",
+    "@acme": "https://acme.com/r/{name}.json"
   }
 }
 ```
-Dùng: `npx shadcn@latest add @magicui/marquee` · `npx shadcn@latest list @magicui`.
-`@acme` trong ví dụ docs là namespace mẫu — chỉ dùng khi bạn có registry thật.
+Dùng: `npx shadcn@latest add @magicui/marquee` · `npx shadcn@latest list @magicui` ·
+`npx shadcn@latest view @magicui/marquee` (xem payload trước khi cài).
+Đăng ký bằng CLI: `npx shadcn@latest registry add @magicui=https://magicui.design/r/{name}.json`.
+
+Namespace bắt buộc: bắt đầu bằng `@`, chỉ chữ/số/`-`/`_`, URL template phải chứa `{name}`.
+`@magicui` là registry thật; `@acme` là namespace mẫu trong docs — chỉ dùng khi có registry thật.
 
 ## References
 - https://ui.shadcn.com/docs
