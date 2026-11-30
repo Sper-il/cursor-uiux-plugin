@@ -1,0 +1,10 @@
+{
+  "name": "uiux-plugin",
+  "description": "UI/UX guidance for Ant Design, shadcn/ui, Tailwind CSS, and MUI",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sper-il"
+  },
+  "logo": "assets/logo.svg",
+  "keywords": ["ui", "ux", "ant-design", "shadcn", "tailwind", "mui"]
+}

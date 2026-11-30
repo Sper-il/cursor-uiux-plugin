@@ -1,0 +1,19 @@
+{
+  "name": "uiux-marketplace",
+  "owner": {
+    "name": "Sper-il",
+    "email": "vohuynhanhtuan0512@gmail.com"
+  },
+  "metadata": {
+    "description": "UI/UX skills for Ant Design, shadcn/ui, Tailwind CSS, and MUI",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "uiux-plugin",
+      "source": "uiux-plugin",
+      "description": "Cursor skills and rules for building polished UI with Ant Design, shadcn/ui, Tailwind CSS, and MUI",
+      "version": "1.0.0"
+    }
+  ]
+}

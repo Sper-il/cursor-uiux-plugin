@@ -1,0 +1,14 @@
+---
+description: UI/UX work rules for React dashboard projects
+globs: **/*.{tsx,jsx,ts,js,css,html}
+alwaysApply: false
+---
+
+# UI/UX rules
+
+- Prefer readable, compact layouts for dense dashboards: clear hierarchy, aligned columns, consistent spacing.
+- Use semantic status colors (positive/negative/warning) consistently across tables, badges, and alerts.
+- For live data screens, show the data source and last update time; distinguish "scanning" from "waiting for session".
+- Keep interactive controls accessible: visible focus states, keyboard operable, labels for inputs.
+- Do not fake timestamps or market data; keep real time axes and source data intact.
+- When a UI library is chosen (Ant Design, shadcn/ui, Tailwind, MUI), follow its native theming/component conventions.
